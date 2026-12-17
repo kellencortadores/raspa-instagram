@@ -1,0 +1,202 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meu mural do Instagram</title><style>
+:root{color-scheme:light dark;--fundo:#eef1f4;--caixa:#fff;--texto:#1d2733;--cor:#b0286b}
+@media(prefers-color-scheme:dark){:root{--fundo:#1b222b;--caixa:#26303b;--texto:#e8edf2;--cor:#ff8fc2}}
+body{font:16px/1.4 "Segoe UI",sans-serif;background:var(--fundo);color:var(--texto);max-width:1100px;margin:auto;padding:20px}
+h1{margin:0} small{opacity:.7;font-weight:normal}
+.topo{position:sticky;top:0;background:var(--fundo);padding:8px 0;z-index:5}
+.linha{margin-top:8px}
+.topo label{margin-right:14px;cursor:pointer}
+#q{width:100%;box-sizing:border-box;font:inherit;padding:10px;margin-top:8px}
+#cat,#fcat{font:inherit;padding:6px;width:190px}
+a{color:var(--cor)}
+details.u{margin:22px 0 10px}
+details.u>summary{font-size:1.3em;font-weight:bold;color:var(--cor);cursor:pointer;margin-bottom:8px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.p{background:var(--caixa);border-radius:8px;overflow:hidden}
+.p img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.sem{aspect-ratio:1;display:flex;align-items:center;justify-content:center;opacity:.6;font-size:.85em}
+.corpo{display:block;color:inherit;text-decoration:none}
+.corpo:hover,.corpo:focus{outline:2px solid var(--cor)}
+.barra{display:flex;justify-content:space-between;align-items:center;padding:4px 6px;font-size:.8em}
+button{font:inherit;cursor:pointer;padding:2px 8px;border-radius:6px;border:1px solid var(--cor);background:none;color:var(--cor)}
+.p.gostei .g{background:var(--cor);color:#fff}
+.catlinha{padding:0 6px 6px}
+.chip{cursor:pointer;font-size:.75em;border:1px dashed var(--cor);border-radius:10px;padding:0 8px;color:var(--cor)}
+.p:not(.gostei) .catlinha,.p.descartado .catlinha{display:none}
+.desfazer{display:none;padding:30px 8px;text-align:center;font-size:.85em;opacity:.8}
+.p.descartado .corpo,.p.descartado .barra{display:none}
+.p.descartado .desfazer{display:block}
+.vazio{opacity:.7}
+</style>
+<div class="topo"><h1>Meu mural do Instagram</h1>
+<div>Atualizado em 16/12/2026 23:35 · <a href="/exportar" download="mural_exportacao.json">⬇ Exportar JSON dos ♥</a></div>
+<div class="linha">Mostrar:
+<label><input type="radio" name="m" value="novo" checked onchange="aplicar()"> Para ver</label>
+<label><input type="radio" name="m" value="gostei" onchange="aplicar()"> Gostei</label>
+<label><input type="radio" name="m" value="todos" onchange="aplicar()"> Todos</label></div>
+<div class="linha">Categoria para os ♥: <input id="cat" list="cats" placeholder="ex.: Natal" oninput="lembrar()">
+<datalist id="cats"><option value="Base para Copos"><option value="Chaveiros"><option value="Cortadores de Biscoitos"><option value="Decoração"><option value="Escolar"><option value="Natal"><option value="Organizadores"><option value="Porta Chaves"><option value="Religiosos"></datalist>
+&nbsp; Ver só a categoria: <select id="fcat" onchange="aplicar()"><option value="">(todas)</option><option>Base para Copos</option><option>Chaveiros</option><option>Cortadores de Biscoitos</option><option>Decoração</option><option>Escolar</option><option>Natal</option><option>Organizadores</option><option>Porta Chaves</option><option>Religiosos</option></select></div>
+<input type="text" id="q" placeholder="Filtrar por perfil ou legenda" oninput="aplicar()"></div>
+<details open class="u"><summary>Inovare Impressões 3D <small>@inovare3dimprimir · 0 para ver · 18 gostei</small></summary><div class="grade"><div class="p gostei" data-id="Dg-oUB3qyrZ" data-user="inovare3dimprimir" data-cat="Natal" data-t="🎄✨ deixe o natal ainda mais especial com detalhes que encantam! ❤
+
+nosso suporte de papel toalha em impressao 3d, com tema natalino, e a combinacao perfeita de criatividade, charme e praticidade para sua cozinha! 🎅🎁
+
+ja estamos aceitando encomendas! chame e garanta o seu! ❤ inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dg-oUB3qyrZ/" title="🎄✨ Deixe o Natal ainda mais especial com detalhes que encantam! ❤️ Nosso suporte de papel toalha em impressão 3D, com tema natalino, é a combinação perfeita de criatividade, charme e praticidade para "><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dg-oUB3qyrZ.jpg"></a><div class="barra"><span>15/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dg7Tm3kKmne" data-user="inovare3dimprimir" data-cat="Porta Chaves" data-t="❤ um cantinho especial para guardar boas lembrancas!
+
+mais que um porta-retrato, um produto 2 em 1 que une carinho, decoracao e praticidade. 🏡
+
+📸 personalize com a foto da sua familia.
+🔑 organize suas chaves com estilo.
+❤ escolha o texto e as cores do seu jeito!
+
+um presente cheio de significado p inovare3dimprimir porta chaves"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dg7Tm3kKmne/" title="❤️ Um cantinho especial para guardar boas lembranças! Mais que um porta-retrato, um produto 2 em 1 que une carinho, decoração e praticidade. 🏡 📸 Personalize com a foto da sua família. 🔑 Organize suas "><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dg7Tm3kKmne.jpg"></a><div class="barra"><span>14/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Porta Chaves</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dg6YShRK4Xs" data-user="inovare3dimprimir" data-cat="Natal" data-t="🎅🎄 o natal fica ainda mais especial com detalhes que encantam!
+
+porta panetones 🎅🏻 
+
+uma peca criativa, feita em impressao 3d, com muito capricho em cada detalhe! inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dg6YShRK4Xs/" title="🎅🎄 O Natal fica ainda mais especial com detalhes que encantam! Porta Panetones 🎅🏻 Uma peça criativa, feita em impressão 3D, com muito capricho em cada detalhe!"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dg6YShRK4Xs.jpg"></a><div class="barra"><span>14/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dg4zV5FEa46" data-user="inovare3dimprimir" data-cat="Natal" data-t="🎅🎄 o espirito natalino tambem chegou a sua cozinha!
+
+nosso suporte de papel-toalha do papai noel e aquele detalhe especial que transforma o ambiente e deixa sua decoracao ainda mais encantadora.
+
+alem de lindo, e pratico e funcional! ❤
+
+🎁 perfeito para decorar sua casa ou presentear alguem especial inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dg4zV5FEa46/" title="🎅🎄 O espírito natalino também chegou à sua cozinha! Nosso suporte de papel-toalha do Papai Noel é aquele detalhe especial que transforma o ambiente e deixa sua decoração ainda mais encantadora. Além d"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dg4zV5FEa46.jpg"></a><div class="barra"><span>13/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dg2RoFbx6w-" data-user="inovare3dimprimir" data-cat="Decoração" data-t="🌿✨ beleza e delicadeza em cada detalhe!
+
+nossa bandeja com vaso decorativo e a combinacao perfeita de charme, elegancia e sofisticacao para transformar qualquer cantinho da sua casa.
+
+uma peca que valoriza a decoracao, deixa o ambiente mais aconchegante e tambem e uma otima opcao para presentear! 💚
+ inovare3dimprimir decoracao"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dg2RoFbx6w-/" title="🌿✨ Beleza e delicadeza em cada detalhe! Nossa bandeja com vaso decorativo é a combinação perfeita de charme, elegância e sofisticação para transformar qualquer cantinho da sua casa. Uma peça que valor"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dg2RoFbx6w-.jpg"></a><div class="barra"><span>12/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Decoração</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DgztJN4KIGa" data-user="inovare3dimprimir" data-cat="Religiosos" data-t="✨ encerre o ano com carinho e originalidade! 🎁
+
+as lembrancinhas de fim de ano sao uma forma especial de agradecer, celebrar conquistas e deixar boas lembrancas em quem fez parte da sua jornada.
+
+na inovare impressoes 3d, transformamos ideias em lembrancas unicas, personalizadas e cheias de signific inovare3dimprimir religiosos"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DgztJN4KIGa/" title="✨ Encerre o ano com carinho e originalidade! 🎁 As lembrancinhas de fim de ano são uma forma especial de agradecer, celebrar conquistas e deixar boas lembranças em quem fez parte da sua jornada. Na Ino"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DgztJN4KIGa.jpg"></a><div class="barra"><span>11/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Religiosos</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dgx-W2pxihU" data-user="inovare3dimprimir" data-cat="Natal" data-t="🎄✨ o natal fica ainda mais especial nos pequenos detalhes!
+
+nossa lembrancinha natalina e perfeita para presentear pessoas queridas, decorar a arvore ou surpreender clientes e colaboradores com um carinho especial. ❤
+
+🎁 uma peca delicada, criativa e feita com muito capricho!
+
+personalize seu natal  inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dgx-W2pxihU/" title="🎄✨ O Natal fica ainda mais especial nos pequenos detalhes! Nossa lembrancinha natalina é perfeita para presentear pessoas queridas, decorar a árvore ou surpreender clientes e colaboradores com um cari"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dgx-W2pxihU.jpg"></a><div class="barra"><span>10/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dgw8MD4qfNs" data-user="inovare3dimprimir" data-cat="Natal" data-t="✨ um brilho especial para transformar seu natal! 🎄⭐
+
+um detalhe que faz toda a diferenca na decoracao! 💛
+
+#inovare3d #natal #decoracaodenatal #impressao3d #natalencantado inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dgw8MD4qfNs/" title="✨ Um brilho especial para transformar seu Natal! 🎄⭐ Um detalhe que faz toda a diferença na decoração! 💛 #Inovare3D #Natal #DecoraçãoDeNatal #Impressão3D #NatalEncantado"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dgw8MD4qfNs.jpg"></a><div class="barra"><span>10/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DgvVV4uqUqg" data-user="inovare3dimprimir" data-cat="Chaveiros" data-t="🙏 ore. confie. entregue nas maos de deus! ❤
+
+um pequeno detalhe que carrega uma grande mensagem. nosso chaveiro personalizado e perfeito para levar consigo uma lembranca diaria de fe, esperanca e confianca em deus.
+
+✨ um presente cheio de significado!
+💙 produzido em impressao 3d, com acabamento esp inovare3dimprimir chaveiros"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DgvVV4uqUqg/" title="🙏 Ore. Confie. Entregue nas mãos de Deus! ❤️ Um pequeno detalhe que carrega uma grande mensagem. Nosso chaveiro personalizado é perfeito para levar consigo uma lembrança diária de fé, esperança e conf"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DgvVV4uqUqg.jpg"></a><div class="barra"><span>09/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Chaveiros</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dgr39D1K58o" data-user="inovare3dimprimir" data-cat="Escolar" data-t="🎓✨ uma lembranca para guardar um momento inesquecivel!
+
+a formatura infantil marca o inicio de uma linda jornada, cheia de descobertas, conquistas e sonhos.
+
+nosso porta-retrato personalizado e perfeito para eternizar esse momento tao especial e transformar uma simples fotografia em uma recordacao p inovare3dimprimir escolar"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dgr39D1K58o/" title="🎓✨ Uma lembrança para guardar um momento inesquecível! A formatura infantil marca o início de uma linda jornada, cheia de descobertas, conquistas e sonhos. Nosso porta-retrato personalizado é perfeito"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dgr39D1K58o.jpg"></a><div class="barra"><span>08/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Escolar</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DgrtqZlqWTt" data-user="inovare3dimprimir" data-cat="Cortadores de Biscoitos" data-t="🎄🍪 o encanto do natal tambem esta nos pequenos detalhes!
+
+deixe seus biscoitos ainda mais especiais com nossos carimbos personalizados de natal! ❤
+
+uma maneira criativa e divertida de decorar suas receitas, trazendo formatos natalinos e aquele toque especial que faz toda a diferenca.
+
+✨ perfeito pa inovare3dimprimir cortadores de biscoitos"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DgrtqZlqWTt/" title="🎄🍪 O encanto do Natal também está nos pequenos detalhes! Deixe seus biscoitos ainda mais especiais com nossos carimbos personalizados de Natal! ❤️ Uma maneira criativa e divertida de decorar suas rece"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DgrtqZlqWTt.jpg"></a><div class="barra"><span>08/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Cortadores de Biscoitos</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DgpQIuOqtzC" data-user="inovare3dimprimir" data-cat="Organizadores" data-t="💙✏ um cantinho especial para organizar a criatividade!
+
+nosso porta-lapis personalizado com o nome benicio e a combinacao perfeita de organizacao, decoracao e carinho! 😍
+
+produzido em impressao 3d, com detalhes em alto-relevo e cores personalizadas para deixar o quartinho infantil ainda mais bonito inovare3dimprimir organizadores"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DgpQIuOqtzC/" title="💙✏️ Um cantinho especial para organizar a criatividade! Nosso porta-lápis personalizado com o nome Benício é a combinação perfeita de organização, decoração e carinho! 😍 Produzido em impressão 3D, com"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DgpQIuOqtzC.jpg"></a><div class="barra"><span>07/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Organizadores</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DgnLxcwxD9l" data-user="inovare3dimprimir" data-cat="Base para Copos" data-t="✨ pequenos detalhes que fazem toda a diferenca!
+
+apresentamos nosso porta-copo personalizado, com design ondulado moderno, acabamento caprichado e fabricacao em impressao 3d.
+
+alem de proteger sua mesa, ele traz estilo e personalidade para qualquer ambiente! 🖤
+
+perfeito para sua casa, escritorio, ba inovare3dimprimir base para copos"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DgnLxcwxD9l/" title="✨ Pequenos detalhes que fazem toda a diferença! Apresentamos nosso porta-copo personalizado, com design ondulado moderno, acabamento caprichado e fabricação em impressão 3D. Além de proteger sua mesa,"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DgnLxcwxD9l.jpg"></a><div class="barra"><span>06/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Base para Copos</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DglAWDYqRmH" data-user="inovare3dimprimir" data-cat="Natal" data-t="🎅🎄 um toque de magia natalina a sua mesa!
+
+nossa porta-talheres em formato de bota do papai noel e aquele detalhe especial que deixa sua ceia ainda mais bonita, divertida e cheia de encanto! ❤
+
+alem de decorar, e uma opcao criativa e funcional para organizar os talheres e surpreender seus convidado inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DglAWDYqRmH/" title="🎅🎄 Um toque de magia natalina à sua mesa! Nossa porta-talheres em formato de bota do Papai Noel é aquele detalhe especial que deixa sua ceia ainda mais bonita, divertida e cheia de encanto! ❤️ Além de"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DglAWDYqRmH.jpg"></a><div class="barra"><span>05/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DgkEDidqm3U" data-user="inovare3dimprimir" data-cat="Natal" data-t="🎄❤ seu natal merece um toque especial!
+
+transforme sua arvore de natal com um enfeite exclusivo, criativo e cheio de charme! 🎅
+
+nosso gorrinho de papai noel em impressao 3d e perfeito para deixar sua decoracao ainda mais bonita e diferenciada.
+
+✨ design encantador
+🎄 ideal para decorar sua arvore
+❤ inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DgkEDidqm3U/" title="🎄❤️ SEU NATAL MERECE UM TOQUE ESPECIAL! Transforme sua árvore de Natal com um enfeite exclusivo, criativo e cheio de charme! 🎅 Nosso Gorrinho de Papai Noel em impressão 3D é perfeito para deixar sua d"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DgkEDidqm3U.jpg"></a><div class="barra"><span>05/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dgh6-PqRLJY" data-user="inovare3dimprimir" data-cat="Natal" data-t="👼🎄 um toque de luz e encanto para sua arvore de natal!
+
+nosso anjinho de natal e uma peca delicada, cheia de significado, perfeita para deixar sua decoracao ainda mais especial. ❤
+
+um simbolo de paz, amor, protecao e esperanca para celebrar a magia do natal!
+
+✨ ideal para pendurar na arvore e traze inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dgh6-PqRLJY/" title="👼🎄 Um toque de luz e encanto para sua árvore de Natal! Nosso Anjinho de Natal é uma peça delicada, cheia de significado, perfeita para deixar sua decoração ainda mais especial. ❤️ Um símbolo de paz, a"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dgh6-PqRLJY.jpg"></a><div class="barra"><span>04/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="Dgf_dZ0I6p2" data-user="inovare3dimprimir" data-cat="Natal" data-t=" inovare3dimprimir natal"><a class="corpo" target="_blank" href="https://www.instagram.com/p/Dgf_dZ0I6p2/" title=""><img loading="lazy" alt="" src="/midia/inovare3dimprimir/Dgf_dZ0I6p2.jpg"></a><div class="barra"><span>03/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Natal</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div><div class="p gostei" data-id="DgdMsB4qcJm" data-user="inovare3dimprimir" data-cat="Organizadores" data-t="✏ organizacao e estilo para o seu dia a dia!
+
+nosso porta-canetas personalizado e perfeito para deixar sua mesa mais bonita, organizada e com a sua personalidade.
+
+ideal para canetas, marca-textos e outros materiais de escritorio. ❤
+
+✨ disponivel em diversas cores! 🖨 produzido em impressao 3d, co inovare3dimprimir organizadores"><a class="corpo" target="_blank" href="https://www.instagram.com/p/DgdMsB4qcJm/" title="✏️ Organização e estilo para o seu dia a dia! Nosso porta-canetas personalizado é perfeito para deixar sua mesa mais bonita, organizada e com a sua personalidade. Ideal para canetas, marca-textos e ou"><img loading="lazy" alt="" src="/midia/inovare3dimprimir/DgdMsB4qcJm.jpg"></a><div class="barra"><span>02/12/2026</span><span><button class="g" title="Gostei" onclick="gostei(this)">♥</button> <button class="d" title="Descartar para sempre" onclick="descartar(this)">✕</button></span></div><div class="catlinha"><span class="chip" title="Clique para trocar a categoria" onclick="trocar(this)">Organizadores</span></div><div class="desfazer">descartado · <a href="#" onclick="restaurar(this);return false">desfazer</a></div></div></div></details>
+<script>
+const s=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const $c=()=>document.getElementById('cat');
+const AVISO='Abra a página pelo programa (a janela dele precisa estar aberta).';
+function lembrar(){try{localStorage.setItem('cat',$c().value)}catch(e){}}
+function registrar(c){
+  if(!c)return;
+  const dl=document.getElementById('cats');
+  if([...dl.options].some(o=>o.value==c))return;
+  const o=document.createElement('option');o.value=c;dl.appendChild(o);
+  const o2=document.createElement('option');o2.textContent=c;document.getElementById('fcat').appendChild(o2);
+}
+function aplicar(){
+  const m=document.querySelector('input[name=m]:checked').value;
+  try{localStorage.setItem('modo',m)}catch(e){}
+  const q=s(document.getElementById('q').value);
+  const fc=document.getElementById('fcat').value;
+  document.querySelectorAll('.p').forEach(p=>{
+    const g=p.classList.contains('gostei');
+    const ok=(m=='todos'||(m=='gostei'&&g)||(m=='novo'&&!g))&&(!fc||p.dataset.cat==fc)&&p.dataset.t.includes(q);
+    p.style.display=(p.classList.contains('descartado')||ok)?'':'none';
+  });
+}
+async function chamar(el,rota,extra){
+  const p=el.closest('.p');
+  const r=await fetch('/'+rota+'?id='+encodeURIComponent(p.dataset.id)+'&user='+encodeURIComponent(p.dataset.user)+(extra||''));
+  return [p,await r.text()];
+}
+async function gostei(b){
+  const p=b.closest('.p');
+  let extra='';
+  if(!p.classList.contains('gostei')){
+    const c=$c().value.trim();
+    if(!c){alert('Escreva a categoria no campo do topo antes de marcar ♥.');$c().focus();return}
+    extra='&cat='+encodeURIComponent(c);
+  }
+  try{
+    const [,r]=await chamar(b,'gostei',extra);
+    if(r.startsWith('1')){
+      const c=r.slice(2);
+      p.classList.add('gostei');p.dataset.cat=c;
+      p.querySelector('.chip').textContent=c||'(sem categoria)';registrar(c);
+    }else{p.classList.remove('gostei');p.dataset.cat=''}
+    aplicar();
+  }catch(e){alert(AVISO)}
+}
+async function trocar(el){
+  const p=el.closest('.p');
+  const n=prompt('Categoria deste post:',p.dataset.cat||$c().value);
+  if(n===null||!n.trim())return;
+  const c=n.trim();
+  try{await chamar(el,'categoria','&cat='+encodeURIComponent(c));p.dataset.cat=c;el.textContent=c;registrar(c);aplicar()}
+  catch(e){alert(AVISO)}
+}
+async function descartar(b){
+  try{const [p]=await chamar(b,'descartar');p.classList.remove('gostei');p.dataset.cat='';p.classList.add('descartado');aplicar()}
+  catch(e){alert(AVISO)}
+}
+async function restaurar(a){
+  try{const [p]=await chamar(a,'restaurar');p.classList.remove('descartado');aplicar()}
+  catch(e){alert(AVISO)}
+}
+try{
+  const m=localStorage.getItem('modo');
+  if(m){const r=document.querySelector('input[name=m][value='+m+']');if(r)r.checked=true}
+  $c().value=localStorage.getItem('cat')||'';
+}catch(e){}
+aplicar();
+</script></html>
